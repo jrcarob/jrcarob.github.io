@@ -1,15 +1,24 @@
 ---
 title: Curriculum Vitæ
 description-meta: "José Caro's CV"
-date: 2026-11-08
+date: 2026-12-11
 title-block-banner: "#771C6D"
 published-title: CV last updated
 engine: knitr 
+fig-cap-location: bottom
 cv:
   pdf: "cv.pdf"
 ---
 
 ```{css echo=FALSE}
+/* chart + map row: wider than the text column, centred on it */
+.cv-figs {
+    width: min(95vw, 1400px);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
 .embed-container {
     position: relative;
     padding-bottom: 129%;
@@ -29,7 +38,11 @@ cv:
 }
 ```
 
-![](research4.png){width="200%"}
+::: {.cv-figs layout="[65,35]" layout-valign="center"}
+![](research4.png)
+
+![Research stays (blue) and in-person talks and conferences (brown).](../talks/map/map.png){fig-alt="Map of Europe showing research stays in Rostock, Brussels, Munich and Barcelona, and in-person talks in Córdoba, Valencia, Toledo, Palma, Alcalá de Henares, Málaga, Manchester and Harrogate."}
+:::
 
 ```{=html}
 <p class="text-center">

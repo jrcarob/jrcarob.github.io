@@ -23,14 +23,14 @@ df <- bind_rows(
     Year = rep(2019:2027, 2),
     Item = "Presentations",
     Type = rep(c("whole", "fractional"), each = 9),
-    Count = c(1, 3, 5, 7, 10, 11, 16, 21, 21,
-              1, 1.67, 3.00, 3.58, 4.42, 4.75, 6.42, 7.83, 7.83)
+    Count = c(1, 3, 5, 7, 10, 11, 16, 21, 24,
+              1, 1.67, 3.00, 3.58, 4.42, 4.75, 6.42, 7.83, 9.17)
   ),
   data.frame(
     Year = rep(c(2021, 2022, 2023, 2024, 2025, 2026, 2027), 2),
     Item = "Google Scholar",
     Type = rep(c("whole", "fractional"), each = 7),
-    Count = rep(c(1, 3, 9, 22, 44, 61, 65), 1)
+    Count = rep(c(1, 3, 9, 22, 44, 61, 67), 1)
   ),
   data.frame(
     Year = rep(c(2021, 2022, 2023, 2024, 2025, 2026, 2027), 2),
@@ -94,7 +94,7 @@ p1 <- base_plot(filter(df, Item %in% c("Journal articles")), 21, seq(0, 20, 5)) 
 p2 <- base_plot(filter(df, Item == "Presentations"), 30, seq(0, 30, 5)) +
   labs(x = "Year") +
   annotate("text", x = 2019.2, y = 25, label = "Presentations", fontface = "bold", hjust = 0, size = 3.8) +
-  annotate("text", x = 2019.2, y = 18, label = "β whole: 21\nβ fractional: 7.83", color = "black", hjust = 0, size = 3)
+  annotate("text", x = 2019.2, y = 18, label = "β whole: 24\nβ fractional: 9.17", color = "black", hjust = 0, size = 3)
 
 p3 <- base_plot(filter(df, Item %in% c("Google Scholar", "Scopus")), 70, seq(0, 70, 10)) +
   annotate("text", x = 2019.2, y = 60, label = "Citations", fontface = "bold", hjust = 0, size = 3.8) +
@@ -105,7 +105,7 @@ p3 <- base_plot(filter(df, Item %in% c("Google Scholar", "Scopus")), 70, seq(0, 
 final_plot <- (p1 | p2 | p3) +
   plot_layout(guides = "collect") +
   plot_annotation(
-    title = "Cumulative whole and fractional count of publications, presentations, and\ncitations (2018 - October 2026) by item type",
+    title = "Cumulative whole and fractional count of publications, presentations, and\ncitations (2018 - December 2026) by item type",
     subtitle = "Fractional counting considers the inverse number of authors involved in a publication as collaborators' contribution."
   ) &
   theme(
@@ -116,3 +116,6 @@ final_plot <- (p1 | p2 | p3) +
   )
 
 print(final_plot)
+
+# Run from the project root: Rscript cv/researcher.R
+ggsave("cv/research4.png", final_plot, width = 1700, height = 750, units = "px", dpi = 192)

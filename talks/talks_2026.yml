@@ -24,22 +24,30 @@
 - title: "Intellectual Structure and Thematic Evolution of Research on Astrotourism: A Semantic-Thematic Bibliometric Analysis"
   date: 2026-06-17
   description: >-
-    23rd International Congress of Academy Innovation, Entepeneurship and Knowledge, Aciek
+    23rd International Congress of Academy Innovation, Entrepreneurship and Knowledge, Aciek
   location: Málaga, Spain
   authors: Caro-Barrera, J.R.; Torres Naranjo, M. & Pérez Priego, M.
   links:
-  #- name: Github repository
-  #  url:  https://github.com/jrcarob/Aciek/tree/main
-  #  icon: fa-brands fa-github 
-  #- name: Slides
-  #  url:  https://github.com/jrcarob/Aciek/blob/main/2025/keynote.pdf
-  #  icon: fa-solid fa-chalkboard-user
-  #- name: Video
-  #  url:  https://github.com/jrcarob/Aciek/blob/main/2025/trophy_hunting_Caro_Priego_Garcia.mp4
-  #  icon: fa-brands fa-youtube
-  #- name: Article
-  #  url:  /research/articles/2026_hunting/
-  #  icon: fa-solid fa-up-right-from-square
+  - name: Github repository
+    url:  https://github.com/jrcarob/Aciek/tree/main/2026
+    icon: fa-brands fa-github
+  - name: Slides
+    url: https://github.com/jrcarob/Aciek/blob/main/2026/Caro-et-al_Astrotourism.pdf
+    icon: fa-solid fa-chalkboard-user
+  - name: Video
+    url: https://github.com/jrcarob/Aciek/blob/main/2026/Astrotourism_Caro-Torres-Perez.mp4
+    icon: fa-brands fa-youtube
 
-
-
+- title: "Hunting Tourism in the Sierra Morena of Córdoba: Visitor Profile and Opportunities for Local Development"
+  date: 2026-11-19
+  description: >-
+    VI International Congress Tourism Heritage Management Cultural and Natural Inland Destinations (CIGESTUR)
+  location: Córdoba, Spain
+  authors: Caro-Barrera, J.R. & Pérez Gálvez, J.C.
+  links:
+  - name: Github repository
+    url: https://github.com/jrcarob/Cigestur/tree/main
+    icon: fa-brands fa-github 
+  - name: Slides (in Spanish)
+    url: https://github.com/jrcarob/Cigestur/blob/main/2026/cigestur26.pdf
+    icon: fa-solid fa-chalkboard-user

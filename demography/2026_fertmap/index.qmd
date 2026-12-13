@@ -1,0 +1,110 @@
+---
+title: "A Decade of Falling Fertility: 2015 to 2025"
+date: 2026-12-11
+title-block-banner: "#F5AD27"
+image: fertility_map.png
+categories:
+  - demography
+  - fertility
+  - TFR
+toc: true
+toc-location: right
+toc-title: "Contents"
+---
+
+## Fewer Children, Almost Everywhere
+
+![](fertility_map.png){.column-page}
+
+### What the map shows
+
+The map compares the total fertility rate (TFR) of 105 countries and territories in 2025 with its level in 2015. The TFR is the average number of children a woman would have if she went through her reproductive years at the age-specific fertility rates of a given year. It is a period measure: it describes the fertility of one calendar year, not the completed family size of any real cohort of women.
+
+The figures are registered data from national statistical offices, compiled by [\@BirthGauge](https://x.com/BirthGauge){target="_blank"}. For nine countries the 2025 figure is not yet available and 2024 is used instead (marked with an asterisk). Countries in grey, most of sub-Saharan Africa and parts of Asia, have no comparable registered series.
+
+Of the 105 countries, 96 had a lower TFR in 2025 than in 2015, one was unchanged (Montenegro, 1.73) and only eight increased. In 2015, 42 of them were at or above the replacement level of about 2.1 children per woman. By 2025 only 19 were.
+
+### The steepest falls
+
+The largest declines are in East Asia and Latin America. Macao fell from 1.14 to 0.47 children per woman (−58.8%), the lowest value on the map. China dropped from 1.75 to 0.93 (−46.9%), Taiwan from 1.18 to 0.70 (−40.7%) and Hong Kong from 1.20 to 0.73 (−39.2%). Thailand, often overlooked in this discussion, went from 1.53 to 0.87 (−43.1%).
+
+Latin America has had the fastest transition of any region. Argentina halved its fertility in ten years, from 2.24 to 1.12 (−50.0%). Chile reached exactly 1.00 (−44.8%), and Mexico, Uruguay and Colombia all lost around 40%. In 2015 Mexico was still above replacement (2.11) and Colombia just below it (2.01); in 2025 both are at 1.25, lower than Spain's 1.33 in 2015.
+
+Nine places now have a TFR below one child per woman: Macao, Taiwan, Hong Kong, South Korea, Thailand, Singapore, Puerto Rico, China and Malta. In 2015 none of them did.
+
+### Europe and North America
+
+Most of Western Europe and North America fall in the 10–25% band. Spain went from 1.33 to 1.11 (−16.5%) and Italy from 1.36 to 1.14 (−16.2%), both among the lowest levels in Europe. France, long the European exception, fell from 1.96 to 1.56 (−20.4%). The Nordic countries, which in 2015 combined high fertility with high female employment, also declined: Sweden from 1.85 to 1.42 (−23.2%) and Finland from 1.65 to 1.31 (−20.6%). The United States dropped from 1.84 to 1.57 (−14.7%) and Canada from 1.60 to 1.26 (−21.3%).
+
+Central and Eastern Europe tell a different story, because the decade had two halves. Many of these countries saw fertility rise until about 2020, helped in several cases by generous family policies, and then fall sharply. Poland went from 1.44 in 2015 to 1.47 in 2020 and 1.08 in 2025. Romania rose to 1.70 and then dropped to 1.24, Czechia to 1.71 and then 1.28, Hungary to 1.56 and then 1.31. The Baltic states fell the most: Lithuania from 1.63 to 1.04 (−36.2%), Latvia from 1.71 to 1.16 (−32.2%) and Estonia from 1.58 to 1.15 (−27.2%). Ukraine (−30.7%) and Belarus (−38.3%) declined even faster.
+
+### Middle East, Central and South Asia
+
+Fertility is still above replacement in much of this region, but it is falling quickly. Egypt went from 3.75 to 2.36 (−37.1%), Turkey from 2.16 to 1.42 (−34.3%) and Iran from 2.16 to 1.47 (−31.9%). India, the world's most populous country, fell from 2.27 to 1.88 by 2024 (−17.2%). Israel is the exception among high-income countries: at 2.88 children per woman, its fertility barely moved (−6.8%).
+
+Kazakhstan shows how much the choice of years matters. Its TFR rose from 2.73 in 2015 to 3.13 in 2020 and then fell to 2.57 in 2025. Over the full decade the change is a modest −5.9%, which hides a fall of almost 18% in the last five years.
+
+### The exceptions
+
+Only eight countries increased their fertility. Uzbekistan stands out, from 2.49 to 3.20 (+28.5%). The others are Mauritius (+11.7%), Bosnia and Herzegovina (+6.1%), Bangladesh (+4.3%, to 2024), Croatia (+4.2%), Cyprus (+2.3%), Bulgaria and Serbia (+0.6% each). Apart from Uzbekistan and Bangladesh, all of them started from very low levels, and none of them is close to replacement.
+
+### Below replacement is the new normal
+
+In 2015, below-replacement fertility was mainly a feature of Europe and East Asia. By 2025 it covers all of Latin America, much of Southeast Asia, Turkey, Iran and India. Most of the countries still above replacement are in the Middle East and Central Asia, and even there fertility is falling. Population ageing, smaller cohorts entering the labour market and pressure on pension and health systems are no longer the concern of a few rich countries; they are becoming a common feature of the twenty-first century.
+
+## Comparing Sources: Registered Data and UN Estimates
+
+![](fertility_map_un.png){.column-page}
+
+The second map shows the same indicator calculated with the UN *World Population Prospects 2024*. It covers every country, including those shown in grey above, but it tells a milder story. For the 104 countries present in both sources, the UN shows a smaller decline in 91, and the median gap is about 8 percentage points. For ten countries the two sources do not even agree on the direction of change.
+
+| Country | Registered data (\@BirthGauge) | UN WPP 2024 |
+|:--|--:|--:|
+| Kazakhstan | −5.9% | +7.1% |
+| Romania | −16.2% | +5.4% |
+| Portugal | −0.8% | +16.7% |
+| Slovakia | −2.9% | +11.8% |
+| Hungary | −9.0% | +3.4% |
+| Greece | −8.3% | +0.8% |
+| Armenia | −0.6% | +5.7% |
+| Bangladesh | +4.3% (2024) | −5.1% |
+| Mauritius | +11.7% | −8.0% |
+| Mexico | −40.8% | −12.5% |
+| Colombia | −37.8% | −8.6% |
+| Poland | −25.0% | −1.1% |
+| Singapore | −29.8% | −1.4% |
+| Lithuania | −36.2% | −28.6% |
+| Latvia | −32.2% | −21.0% |
+| Estonia | −27.2% | −13.0% |
+| China | −46.9% | −38.9% |
+| Argentina | −50.0% | −36.0% |
+
+Most of the gap has a simple explanation. The UN estimates end in 2023, so its 2025 values are projections, and the medium variant assumes that the fall in fertility slows down. In the registered data, the fall did not slow down after 2022; in many countries it sped up. This is why the gap is largest in Latin America (Mexico, Colombia) and in Central and Eastern Europe (Poland, Romania, Hungary, Slovakia), where the most recent years were the steepest. The UN series captures the rise in these countries during the late 2010s but not the decline that followed, so the decade looks like stability or even growth.
+
+The few cases where the UN shows a steeper decline, such as Bangladesh and Mauritius, go the other way: the UN model draws on surveys and long-term trends, and does not follow every short-term rise in the national figures.
+
+### Why fertility figures rarely agree
+
+These differences are not specific to these two sources. Any two published TFR figures for the same country and year can differ, for several reasons:
+
+- **Registered or estimated.** Statistical offices compute the TFR from birth registrations. International databases such as the UN, the World Bank or the US Census Bureau's International Database model fertility from registrations, censuses and surveys, and smooth the result.
+- **Observed or projected.** The most recent years in international databases are often projections, made before the latest data were available.
+- **Provisional or final.** National offices first publish provisional figures and revise them a year or two later, once late registrations arrive. Compilations like \@BirthGauge's also use partial-year or rolling 12-month figures for the latest year.
+- **Different vintages.** Each revision of the UN *World Population Prospects* re-estimates the whole series back to 1950, so the 2022 and 2024 editions can give different values for the same past year.
+- **Different denominators.** The TFR divides births by the number of women at each age. After a census or a revision of migration estimates, the population counts change, and so does the TFR, even if the number of births does not. Several figures in the registered table are corrected for unrecorded emigration for exactly this reason.
+- **Who is counted.** Births can be counted by place of occurrence or by mother's residence, and for residents only or for nationals only, as in the Gulf states.
+- **Where the borders are.** Territories such as Kosovo, northern Cyprus, Hong Kong or Macao are sometimes included in a country and sometimes reported on their own.
+- **Different years.** Compilations that mix years, as this map does with 2024 data for nine countries, are not strictly comparable.
+
+None of these makes one source right and the other wrong. They answer slightly different questions. Registered data are closer to what is happening now; model-based estimates are more complete and more comparable across countries. When comparing figures, check the source, the edition and whether the most recent years are observed or projected.
+
+## Reproducibility: Recreating the Figures in R
+
+The data behind the first map are in [`birthgauge_tfr.csv`](birthgauge_tfr.csv) (also as [`birthgauge_tfr.xlsx`](birthgauge_tfr.xlsx), with a sheet of notes), transcribed from \@BirthGauge's table *Data on Births and the Total Fertility Rate (TFR) 2026*. The file also includes the number of births in 2025 and 2026, TFR values for 2020 and 2026, and the original footnote flags.
+
+The script [`fertility_map.R`](fertility_map.R) reads the CSV, computes the percentage change in TFR between 2015 and 2025 (2024 where 2025 is missing), and draws the map on a Robinson projection with `sf` and `ggplot2`, using a continuous colour scale from −60% to +30%. The UN map is produced by [`fertility_map_un.R`](fertility_map_un.R), which downloads the *World Population Prospects 2024* series from Our World in Data and uses the same design.
+
+```{r}
+#| eval: false
+#| file: fertility_map.R
+```

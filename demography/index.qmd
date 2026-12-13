@@ -24,6 +24,19 @@ whose websites served as the inspiration for this small section dedicated to dem
 
 ::::: {.card .g-col-12 .g-col-sm-4}
 
+[![](img/fertmap.png){.card-img-top}](2026_fertmap/index.qmd)
+
+:::: {.card-body}
+#### A Decade of Falling Fertility
+
+How the **total fertility rate** changed between 2015 and 2025 worldwide, with registered data compared against UN estimates.
+
+::::
+
+:::::
+
+::::: {.card .g-col-12 .g-col-sm-4}
+
 [![](img/sticker.png){.card-img-top .mx-auto .d-block width=75%}](2026_inedemogR/index.qmd)
 
 :::: {.card-body}
@@ -74,10 +87,6 @@ Data Viz of **highest life expectancy** projections worldwide.
 ::::
 
 :::::
-
-::::::
-
-:::::: {.grid}
 
 ::::: {.card .g-col-12 .g-col-sm-4}
 
